@@ -5,7 +5,7 @@ const CACHE_TTL_MS = 10 * 60 * 1000; // 10 minutes
 const cache = new Map(); // key: fetcher.url → { data, expiresAt }
 
 // Longer than the route's own upstream timeout so the server's error message wins when it can produce one.
-const REQUEST_TIMEOUT_MS = 10000;
+const REQUEST_TIMEOUT_MS = 20000;
 
 /**
  * Fetch suggested models for a provider using its modelsFetcher config.
